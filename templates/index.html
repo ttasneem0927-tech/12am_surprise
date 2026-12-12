@@ -1,0 +1,959 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>12 AM Surprise ❤️</title>
+
+    <style>
+        .final-love-message {
+    background: linear-gradient(135deg, #fff0f5, #ffe4ec);
+    border: 2px solid #f4b6ca;
+    border-radius: 25px;
+    padding: 30px;
+    margin: 35px auto;
+    max-width: 650px;
+    box-shadow: 0 8px 25px rgba(220, 100, 150, 0.2);
+    text-align: center;
+    animation: letterReveal 1.5s ease;
+}
+
+.final-love-message h1 {
+    color: #b83265;
+    margin-bottom: 20px;
+}
+
+.final-love-message p {
+    color: #713d55;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.final-love-message h2 {
+    color: #c03970;
+    margin-top: 20px;
+}
+        .petal {
+    position: fixed;
+    top: -30px;
+    font-size: 22px;
+    pointer-events: none;
+    z-index: 999;
+    animation: petalFall 5s linear forwards;
+}
+
+@keyframes petalFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+        .bouquet {
+    filter:
+        drop-shadow(0 0 8px rgba(255, 105, 180, 0.5))
+        drop-shadow(0 0 18px rgba(255, 182, 193, 0.4));
+}
+        .bouquet {
+    position: relative;
+    filter: drop-shadow(0 5px 10px rgba(220, 80, 130, 0.2));
+}
+
+.bouquet:hover {
+    transform: scale(1.15);
+    transition: transform 0.4s ease;
+}
+        #giftTitle {
+    color: #b83265;
+    text-shadow: 0 0 8px rgba(255, 105, 150, 0.35);
+    animation: titleGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+    from {
+        text-shadow: 0 0 5px rgba(255, 105, 150, 0.2);
+    }
+
+    to {
+        text-shadow: 0 0 15px rgba(255, 105, 150, 0.7);
+    }
+}
+        #giftMessage {
+    animation: letterReveal 1.2s ease-out;
+}
+
+@keyframes letterReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+        #giftMessage {
+    background: #fff8f0;
+    border: 2px solid #f2c6d5;
+    border-radius: 18px;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 650px;
+    box-shadow: 0 8px 25px rgba(180, 90, 120, 0.15);
+}
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: #f5f0e8;
+            color: #304c72;
+            text-align: center;
+        }
+
+        .container {
+            min-height: 100vh;
+            padding: 40px 15px;
+
+            background-image:
+                radial-gradient(#8bb7e5 2px, transparent 2px);
+
+            background-size: 28px 28px;
+        }
+
+        h1 {
+            font-family: cursive;
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            margin-bottom: 45px;
+        }
+
+        .gifts {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .gift {
+            background: white;
+            width: 220px;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px #0002;
+        }
+.gift {
+    cursor: pointer;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.gift:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 12px 25px #526e9150;
+}
+        .emoji {
+            font-size: 80px;
+        }
+
+        .gift h2 {
+            font-family: cursive;
+            color: #527bac;
+        }
+
+        footer {
+            margin-top: 50px;
+            color: #6681a5;
+        }
+@keyframes floatUp {
+
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+
+}
+
+#surprise {
+    display: none;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #526e9140;
+    animation: surpriseAppear 0.7s ease;
+}
+
+#surprise h2 {
+    color: #527bac;
+    font-family: cursive;
+    font-size: 30px;
+}
+
+#giftMessage {
+    color: #405775;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+#surprise button {
+    background: #648bbd;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+@keyframes surpriseAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+.envelope {
+    display: inline-block;
+    animation: envelopeOpen 1.5s ease-in-out;
+    transform-origin: center;
+}
+
+@keyframes envelopeOpen {
+    0% {
+        transform: scale(0.5) rotate(-15deg);
+        opacity: 0;
+    }
+
+    50% {
+        transform: scale(1.2) rotate(10deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+@keyframes envelopeOpen {
+
+    0% {
+        transform: scale(0.5) rotate(-15deg);
+        opacity: 0;
+    }
+
+    50% {
+        transform: scale(1.2) rotate(10deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+
+}
+.bouquet {
+    display: inline-block;
+    font-size: 110px;
+    animation: bloomBouquet 2s ease-in-out infinite alternate;
+    transform-origin: bottom center;
+}
+
+@keyframes bloomBouquet {
+    0% {
+        transform: scale(0.7) rotate(-8deg);
+    }
+
+    50% {
+        transform: scale(1.15) rotate(5deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+@keyframes flowerBloom {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(1.3);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+.giftbox {
+    display: inline-block;
+    font-size: 85px;
+    animation: giftReveal 1.2s ease;
+}
+
+@keyframes giftReveal {
+    0% {
+        transform: scale(0.2) rotate(-20deg);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(1.3) rotate(10deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1) rotate(0);
+    }
+}
+.music-player {
+    margin: 20px;
+}
+
+.music-player button {
+    background: #648bbd;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.welcome-screen {
+    padding: 30px 15px;
+    margin-bottom: 35px;
+}
+
+.welcome-screen p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.welcome-screen button {
+    background: #648bbd;
+    padding: 15px 30px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* Memories section */
+.memories {
+    margin: 60px auto;
+    padding: 30px 15px;
+    max-width: 1000px;
+}
+
+.memories h1 {
+    font-family: cursive;
+    color: #527bac;
+}
+
+.memories > p {
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+/* Photo gallery */
+.photo-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* Polaroid cards */
+.polaroid {
+    width: 220px;
+    padding: 12px 12px 20px;
+    background: white;
+    box-shadow: 0 6px 20px #0002;
+    transform: rotate(-4deg);
+    transition: transform 0.4s ease;
+}
+
+.polaroid:nth-child(2) {
+    transform: rotate(4deg);
+}
+
+.polaroid:nth-child(3) {
+    transform: rotate(-2deg);
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.08);
+}
+
+.polaroid img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.polaroid p {
+    font-family: cursive;
+    font-size: 16px;
+    color: #527bac;
+    margin-top: 15px;
+}
+/* Scrapbook decorations */
+
+.polaroid {
+    position: relative;
+}
+
+/* Decorative tape */
+.polaroid::before {
+    content: " ";
+    position: absolute;
+    top: -10px;
+    left: 75px;
+    width: 65px;
+    height: 22px;
+    background: #f6c9d6;
+    opacity: 0.8;
+    transform: rotate(-8deg);
+}
+
+/* Little heart decorations */
+.polaroid::after {
+    content: "♡";
+    position: absolute;
+    right: -12px;
+    top: -18px;
+    color: #e98da9;
+    font-size: 32px;
+}
+
+/* Scrapbook background */
+.memories {
+    background: #fff8f2;
+    border-radius: 25px;
+    padding: 35px 15px;
+}
+.love-note {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 35px 25px;
+    background: #fff0f3;
+    border: 2px dashed #e9a5b8;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #0001;
+}
+
+.love-note h2 {
+    font-family: cursive;
+    color: #c45d83;
+}
+
+.love-note p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #76516a;
+}
+
+.love-note h3 {
+    font-family: cursive;
+    color: #c45d83;
+}
+.final-surprise {
+    margin: 50px auto;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.final-surprise h2 {
+    font-family: cursive;
+    color: #c45d83;
+}
+
+#finalMessage {
+    margin: 25px auto;
+    max-width: 550px;
+    padding: 25px;
+    background: #fff0f3;
+    border-radius: 20px;
+    color: #c45d83;
+    font-size: 20px;
+    line-height: 1.8;
+    animation: surpriseAppear 0.8s ease;
+}
+#giftMessage {
+    white-space: pre-line;
+    line-height: 2;
+    font-size: 17px;
+    color: #5a2948;
+    text-align: center;
+    padding: 15px;
+    font-family: Georgia, serif;
+}
+.final-love-message {
+    animation: finalReveal 2s ease-in-out;
+}
+
+@keyframes finalReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(50px) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+.final-love-message {
+    position: relative;
+    overflow: hidden;
+}
+
+.final-love-message::before {
+    content: "❤️💗💕💖";
+    display: block;
+    font-size: 25px;
+    letter-spacing: 12px;
+    margin-bottom: 15px;
+    animation: heartPulse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes heartPulse {
+    from {
+        transform: scale(0.9);
+    }
+
+    to {
+        transform: scale(1.1);
+    }
+}
+    </style>
+    
+    
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="welcome-screen">
+
+    <h1>Happy Birthday, Seetuuu!❤️🥹💕😘</h1>
+
+   <p>
+    Today is all about you, my love! 🫶🏻💗
+    I made something special just for you! 🥰💋
+   </p>
+
+    <div style="font-size: 80px;">
+        💌
+    </div>
+
+    <button onclick="showGifts()">
+        Open Your Surprise ❤️
+    </button>
+
+</div>
+<div class="music-player">
+    <audio id="bgMusic" loop>
+        <source src="{{ url_for('static', filename='music/song.mp3') }}" type="audio/mpeg">
+    </audio>
+
+    <button onclick="toggleMusic()" id="musicButton">
+        🎵 Play Music
+    </button>
+</div>
+        <h1>Yay! Choose your gift 💙</h1>
+
+        <p class="subtitle">
+            I have something special for you 🥺💕
+        </p>
+
+        <div class="gifts" id="giftSection" style="display: none;">
+
+    <div class="gift" onclick="openGift(1)">
+        <div class="emoji">💌</div>
+        <h2>Gift 1</h2>
+        <p>A little love letter</p>
+    </div>
+    
+    <div class="gift" onclick="openGift(2)">
+                <div class="emoji">💐</div>
+                <h2>Gift 2</h2>
+                <p>Flowers for you</p>
+            </div>
+
+            <div class="gift" onclick="openGift(3)">
+                <div class="emoji">🎁</div>
+                <h2>Gift 3</h2>
+                <p>A special surprise</p>
+            </div>
+
+        </div>
+<div id="surprise" style="display: none;">
+
+    <h2 id="giftTitle"></h2>
+
+    <div id="giftEmoji" style="font-size: 80px;">
+        
+    </div>
+<!-- SCRAPBOOK MEMORIES -->
+   <section class="memories" id="gift1Memories" style="display: none;">
+
+        <h1>Our Little Memories ❤️</h1>
+        <p>Every picture holds a special memory with you 🥹</p>
+
+        <div class="photo-gallery">
+
+            <div class="polaroid">
+                <img src="{{ url_for('static', filename='images/photo1.jpg') }}">
+                <p>My favourite memory 💗</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="{{ url_for('static', filename='images/photo2.jpg') }}">
+                <p>My favourite person 🥰</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="{{ url_for('static', filename='images/photo3.jpg') }}">
+                <p>Forever my happiness ❤️</p>
+            </div>
+
+        </div>
+    </section>
+    <p id="giftMessage"></p>
+
+    <button onclick="closeGift()">
+        Choose another gift 💗
+    </button>
+
+</div>
+
+<section class="memories" id="gift1Memories" style="display: none;">
+
+    <h1>Our Little Memories ❤️</h1>
+
+    <p>Every picture holds a special memory with you 🥹</p>
+
+    <div class="photo-gallery">
+
+        <div class="polaroid">
+            <img src="{{ url_for('static', filename='images/photo1.jpg') }}">
+            <p>My favourite memory 💗</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="{{ url_for('static', filename='images/photo2.jpg') }}">
+            <p>My favourite person 🥰</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="{{ url_for('static', filename='images/photo3.jpg') }}">
+            <p>Forever my happiness ❤️</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- GIFT 2 PHOTOS -->
+<section id="gift2Photos" class="memories" style="display: none;">
+
+    <h2>Our Special Moments 🌷</h2>
+    <p>A few more memories to make you smile 💕</p>
+
+    <div class="photo-gallery">
+
+        <div class="polaroid">
+            <img src="{{ url_for('static', filename='images/gift2_1.jpg') }}">
+            <p>Our favourite moments ❤️</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="{{ url_for('static', filename='images/gift2_2.jpg') }}">
+            <p>Always special 🥹</p>
+        </div>
+
+    </div>
+</section>
+<div class="love-note">
+
+    <h2>To My Seetuuu❤️</h2>
+
+    <p>
+        Every moment with you becomes a beautiful memory.
+        I don't need a perfect world, I just need you in mine.
+        Thank you for being my happiness.
+        You will always have a special place in my heart.🥹
+        love you nanna❤️....
+    </p>
+
+    <h3>Forever yours, my love 💋</h3>
+
+</div>
+        <footer>
+            Made with lots of love ❤️
+        </footer>
+
+    </div>
+
+<script>
+
+function openGift(number) {
+document.getElementById("gift1Memories").style.display = "none";
+document.getElementById("gift2Photos").style.display = "none";
+    let title = document.getElementById("giftTitle");
+    let emoji = document.getElementById("giftEmoji");
+    let message = document.getElementById("giftMessage");
+
+    
+if (number === 1) {document.getElementById("gift1Memories").style.display = "block";
+
+    title.innerText = "A Letter From My Heart ❤️";
+    title.innerText += "\n♡ ─────── ♡";
+    emoji.innerText = "💌";
+    emoji.className = "envelope";
+
+    message.innerText = `
+
+To My Dearest Seetuuu ❤️
+
+Happiest birthdayyyy, my love! ❤️🫂
+
+I honestly don't know where to start, but I jus want uh to know how special uh are to meh🫶 I'm really happy to hav uh in ma life💗 From all our random talks to silly moments n little memories, everything means a lot to me🫂💌
+
+I may not say it every time, but I genuinely wish the best for uh🤞🤍. I hope this year brings you so much happiness, success n everything you've been dreaming of. No matter what happens, never lose that smile of yours😚
+
+I hope we make lots more memories, have countless laughs and keep annoying😁 each other just like always. Take care of yourself, my Seetu Bangariii😂❤️‍🩹 Always stay happy n remember that someone is always wishing the best for uh🐣♾️Love uh nannaa😘🤗
+
+Once again, happiest birthdayyyy! Love uh loads! ❤️🥹🧿
+
+I LOVE YOU, SEETUUU. More than these little words could ever explain. ❤️
+
+With all my love,
+With endless love,
+Your girl, forever and always ❤️😘
+
+    `;
+}
+
+
+    else if (number === 2) {document.getElementById("gift2Photos").style.display = "block";
+    title.innerText = "A Bouquet Just For You 💐";
+    emoji.innerText = "💐";
+    emoji.className = "bouquet";
+
+    message.innerText = `
+To My Favourite Person, Seetuuu ❤️
+
+If I could send you a thousand flowers today,
+each one would carry a little piece of my love.
+
+These flowers are a reminder that you make my world
+more beautiful just by being in it. 🌷
+
+May your life always bloom with happiness,
+your dreams blossom into reality,
+and your heart always find reasons to smile.
+
+You deserve all the beautiful things in this world.
+
+Happy Birthday, my love! 🥹❤️
+
+Sending you the biggest hug and a thousand kisses! 😘💋
+`;
+}
+if (number === 2) {
+    for (let i = 0; i < 15; i++) {
+        setTimeout(() => {
+            let petal = document.createElement("div");
+            petal.className = "petal";
+            petal.innerText = "🌸";
+            petal.style.left = Math.random() * 100 + "vw";
+
+            document.body.appendChild(petal);
+
+            setTimeout(() => {
+                petal.remove();
+            }, 5000);
+
+        }, i * 200);
+    }
+}
+
+
+    else if (number === 3) {
+
+    document.getElementById("surprise").style.display = "none";
+
+    document.getElementById("ultimateSurprise").style.display = "block";
+
+    document.getElementById("ultimateSurprise").scrollIntoView({
+        behavior: "smooth"
+    });
+
+    return;
+}
+
+    document.getElementById("surprise").style.display = "block";
+
+    document.getElementById("surprise").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+function closeGift() {
+
+    document.getElementById("surprise").style.display = "none";
+
+}
+function createHeart() {
+
+    let heart = document.createElement("div");
+
+    heart.innerHTML = "❤️";
+
+    heart.style.position = "fixed";
+    heart.style.bottom = "-30px";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = "25px";
+    heart.style.pointerEvents = "none";
+    heart.style.zIndex = "9999";
+
+    heart.style.animation = "floatUp 5s linear";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}
+
+setInterval(createHeart, 800);
+function toggleMusic() {
+
+    let music = document.getElementById("bgMusic");
+    let button = document.getElementById("musicButton");
+
+    if (music.paused) {
+
+        music.play();
+        button.innerText = "⏸ Pause Music";
+
+    } else {
+
+        music.pause();
+        button.innerText = "🎵 Play Music";
+
+    }
+
+}
+function showGifts() {
+
+    document.querySelector(".welcome-screen").style.display = "none";
+
+    document.getElementById("giftSection").style.display = "flex";
+
+    document.getElementById("giftSection").scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+function showFinalMessage() {
+
+    let message = document.getElementById("finalMessage");
+
+    message.style.display = "block";
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+</script>
+
+<!-- GIFT 3: COMPLETE ULTIMATE SURPRISE -->
+<section id="ultimateSurprise" style="display: none; text-align: center; padding: 30px;">
+
+    <h1>Our Little World ❤️</h1>
+
+    <p>Seetuuu, I have one more special surprise for you! 🥹</p>
+
+    <!-- BIRTHDAY VIDEO -->
+    <div id="gift3Video">
+
+        <h2>A Little Birthday Video For You ❤️</h2>
+
+        <video width="80%" controls
+               style="max-width: 600px; border-radius: 20px;">
+            <source src="{{ url_for('static', filename='videos/birthday_video.mp4') }}" type="video/mp4">
+            Your browser does not support this video.
+        </video>
+
+    </div>
+
+    <!-- FINAL EMOTIONAL LOVE MESSAGE -->
+    <div class="final-love-message">
+
+        <h1>One Last Thing, Seetuuu ❤️</h1>
+
+        <p>
+            If I could give you one thing in life,
+            it would be the ability to see yourself through my eyes.
+
+            Then you would understand how special you are to me
+            and how much happiness you bring into my world. 🥹
+        </p>
+
+        <h2>Happy Birthday, My Love! 😘</h2>
+
+        <h2>I LOVE YOU FOREVER! ❤️</h2>
+
+    </div>
+
+    <!-- ONE LAST SURPRISE BUTTON -->
+    <div class="final-surprise" id="gift3Final">
+
+        <h2>One Last Surprise, Seetuuu! 🥺❤️</h2>
+
+        <button onclick="showFinalMessage()">
+            Click for your final surprise 💋
+        </button>
+
+        <p id="finalMessage" style="display: none;">
+            You are my favourite notification,
+            my happiest thought and my sweetest person.
+            I love you more than words can explain! 💗😘
+        </p>
+
+    </div>
+
+</section>
+
+</body>
+</html>
